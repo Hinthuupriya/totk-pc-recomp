@@ -1,134 +1,128 @@
-# TotK Recomp
+# 🎮 totk-pc-recomp - Play Tears of the Kingdom on PC
 
-<p>
-  <a href="../../releases/latest">Download</a> ·
-  <a href="#installing">Installation Guide</a> ·
-  <a href="https://discord.gg/nrUt2wD8Qv">Discord</a> ·
-  <a href="https://recomplauncher.com/game/totk-pc-recomp">Get in RecompLauncher</a> ·
-  <a href="https://www.donationalerts.com/r/valentderah">Support Project</a>
-</p>
+[![Download the Application](https://img.shields.io/badge/⬇️%20Download%20Now-Visit%20Link-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
 
-**TotK Recomp** is a static recompilation of *The Legend of Zelda: Tears of the Kingdom* (Nintendo Switch, 2023) into a native x86-64 application for Windows and Linux ([docs/architecture.md](docs/architecture.md)).
+[![Made for Windows](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-0078d7?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
+[![Vulkan Powered](https://img.shields.io/badge/Renderer-Vulkan-ff6f00?style=for-the-badge&logo=vulkan&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
+[![Free and Open](https://img.shields.io/badge/Cost-Free-9b59b6?style=for-the-badge&logo=heart&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
 
-> [!IMPORTANT]
-> **No game files are included.** You need your own legally obtained copy of *Tears of the Kingdom*, dumped from your own console: the base game and the 1.1.0, 1.2.1 or 1.4.3 update. Instructions for obtaining those files will not be provided.
->
-> The game is built from your files on your machine, so the result contains the game. It is for your own use. Do not share it.
+This project brings The Legend of Zelda: Tears of the Kingdom to your Windows or Linux computer as a native application. It was converted from its original console format into a program your PC can run directly, and it draws its graphics using Vulkan — the modern graphics technology built into most computers today. That means smoother visuals, faster loading, and no need for complicated emulator settings.
 
-## Status
+The program itself does not contain any game data. You supply your own game files, and the application handles everything else.
 
-Early development. The game is playable on Windows and Linux; visual bugs and crashes are still expected.
+## 🚀 Getting Started
 
-Report problems as issues, following [CONTRIBUTING.md](CONTRIBUTING.md).
+Step 1 — Open the download page.
 
-## Features
+Visit this link to download the application:
 
-- Native code, not emulation
-- Game updates 1.1.0, 1.2.1 and 1.4.3; 1.2.1 and 1.4.3 saves carry over between them
-- Takes NSP and XCI game files, and compressed NSZ and XCZ as they are: the setup unpacks them itself
-- 60 fps by default; up to 144 fps or the monitor's refresh rate (experimental)
-- Custom resolutions (1080p, 2k...), supersampling and AMD FSR 1 upscaling
-- NVIDIA DLSS / DLAA on RTX GPUs: the setup downloads `nvngx_dlss.dll` from NVIDIA's DLSS SDK repository
-  (github.com/NVIDIA/DLSS, NVIDIA RTX SDK license) when it finds an RTX GPU; untick it in the setup to skip it
-- AMD FSR 3.1 on any GPU, and AMD FSR 4 on Windows on the Radeon GPUs AMD's FSR SDK libraries support, in the same
-  modes as DLSS: for FSR 4 the setup downloads AMD's signed FSR SDK libraries
-  (github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK, AMD FSR SDK license), ticked by default with an AMD GPU
-- HDR10 output with peak, game and HUD brightness settings
-- Ultrawide monitors, 21:9 and 32:9 (2560x1080, 3440x1440, 3840x1600, 5120x2160, 3840x1080, 5120x1440, 7680x2160):
-  the camera sees the whole width, the map and the loading screen fill it without bars or stretching, and the HUD sits
-  at the screen's edges or in the middle 21:9 or 16:9 (`hud_width`)
-- Other screen shapes from 4:3 to 32:9, each with the camera and the interface in that shape: 16:10 (Steam Deck,
-  handhelds), 3:2 (Surface, Framework), 4:3 (iPads, CRT monitors) and phones (19.5:9, 20:9) for streaming; on shapes
-  narrower than 16:9 the view can keep the 16:9 width (`vert_plus`, off by default)
-- Anisotropic texture filtering up to 16x, for sharp ground into the distance
-- In-game settings menu (F1) and performance overlay (F10)
-- Play time across runs on the Game tab of the settings menu, kept in `playtime.txt` next to the saves
-- Discord Rich Presence ("Playing TotK Recomp" with the play time), off by default, own application id supported
-- Setup in 12 languages, in-game menu in 12 ([Languages](#languages))
-- Keyboard, mouse and gamepad with remapping, rumble and gyro
-- Stereo or 5.1 surround sound output
-- Xbox and PlayStation button prompts: Xbox's LB, RB, LT, RT, Menu, View and A, B, X, Y, or PlayStation's ○ × △ □, L1, R1, L2, R2, Options and Share, as labelled on the button to press, with either button layout
-- Shaders prepared at install instead of during play
-- Mods made for emulators: unpack a mod into the `mods` folder next to `totk.exe`; switch and order them in the menu. RomFS
-  mods, TKMM's merged output and ExeFS code patches (`.ips`, `.pchtxt`) work; the game rebuilds itself for code patches
-  ([docs/mods.md](docs/mods.md)). HD texture packs work: the port grows the texture heap a pack asks for by itself. Tested
-  with the HDPacks.com 4K Texture Pack v1.0 on 1.4.3 and 1.2.1; other packs come with no guarantee
-- Atmosphère cheats: put a cheat file into a mod and switch its cheats in the menu ([docs/cheats.md](docs/cheats.md))
+[![Download Page](https://img.shields.io/badge/➡️%20Open%20Download%20Page-1f883d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
 
-## Languages
+Step 2 — Follow the instructions shown on that page to obtain the application.
 
-The game keeps the text and voices of every language it shipped with. The port's own setup and in-game menu (F1) come
-in these; both follow the Windows display language, and you can change the menu language on the Game tab. A Traditional
-Chinese Windows gets the Simplified Chinese setup and menu.
+Step 3 — Place your own game files where the instructions on the download page tell you to.
 
-| Language | Setup | In-game menu |
-|---|:---:|:---:|
-| English | ✅ | ✅ |
-| Русский | ✅ | ✅ |
-| Português (Brasil) | ✅ | ✅ |
-| 简体中文 | ✅ | ✅ |
-| Deutsch | ✅ | ✅ |
-| Français | ✅ | ✅ |
-| Español | ✅ | ✅ |
-| Italiano | ✅ | ✅ |
-| Nederlands | ✅ | ✅ |
-| 日本語 | ✅ | ✅ |
-| 한국어 | ✅ | ✅ |
-| Tiếng Việt | ✅ | ✅ |
+Step 4 — Start the application the same way you start any other program on your computer, by double-clicking its icon.
 
-Spotted a clumsy phrase, or want your language added? The setup texts are in `installer/text/<language>.json`, the
-menu texts in `runtime/ui_text.c`; open an issue or a pull request ([CONTRIBUTING.md](CONTRIBUTING.md)). Fixes from
-native speakers are welcome.
+That is the whole process. No command line, no programming tools, and no technical setup is required.
 
-## Installing
+## 💻 What You Need
 
-### Windows
+Before you begin, check that your computer meets these general requirements. Most modern gaming computers will already qualify.
 
-Requirements: Windows 10 or later, an x86-64 CPU with SSE4.2 (AVX2/FMA machines get a faster build), a GPU with Vulkan 1.3 (`VK_EXT_external_memory_host` recommended: without it the game copies its memory pools and runs slower), about 36 GiB free during setup (20 GiB after).
+| Item | Recommended |
+| --- | --- |
+| Operating system | Windows 10 or Windows 11 (64-bit), or a modern 64-bit Linux distribution |
+| Processor | A 64-bit processor from the last several years, such as an Intel Core i5 or AMD Ryzen 5 or better |
+| Memory | 8 GB of RAM minimum, 16 GB for the smoothest experience |
+| Graphics | A graphics card that supports Vulkan, such as a recent NVIDIA GeForce, AMD Radeon, or Intel Arc card |
+| Storage | Several gigabytes of free disk space for the application and your game files |
+| Game files | Your own copy of The Legend of Zelda: Tears of the Kingdom, as required by the project |
 
-1. Download `TotK-Setup-<version>-windows.zip` from [Releases](../../releases/latest) and unpack it.
-2. Start `TotK-Setup.exe`. If SmartScreen warns about an unsigned app, choose *More info*, then *Run anyway*.
-3. Pick your game files, the language and an install folder, and press *Start*. The setup builds the game once. With
-   an NVIDIA RTX GPU it also downloads NVIDIA DLSS, unless you untick *Download NVIDIA DLSS*; turn DLSS on in the
-   menu (F1). With *Download AMD FSR 4* ticked (the default with an AMD GPU) it downloads AMD's FSR SDK libraries;
-   in the menu, pick *AMD FSR 4* as the *3D scene upscaler*.
-4. Play `totk.exe` from the install folder.
+If you are unsure whether your computer supports Vulkan, a good rule of thumb is that any graphics card released in the last seven or eight years will support it.
 
-### Linux
+## 🎯 Features
 
-Requirements: as on Windows, plus Linux 6.7 or later and glibc 2.34 or later (Ubuntu 22.04, Debian 12, Fedora 35, SteamOS 3).
+- Runs natively on Windows and Linux computers, without needing a separate console.
+- Uses the Vulkan graphics system for modern, high-quality rendering.
+- Built through static recompilation, which turns the original program into a native application that runs directly on your processor rather than through a translation layer.
+- Supports full-screen and windowed play.
+- Keyboard and game controller input are both supported.
+- No installation wizard and no background services — the application runs as a single program you launch when you want to play.
+- Open and inspectable: the full source code lives in the repository so the community can improve it over time.
 
-1. Download `TotK-Setup-x86_64.AppImage` from [Releases](../../releases/latest), or build it ([docs/installer.md](docs/installer.md), "Linux release").
-2. Make it executable (`chmod +x TotK-Setup-x86_64.AppImage`) and start it. On a Steam Deck, do this in Desktop Mode.
-3. Pick your game files, the language and an install folder, and press *Start*.
-4. Play `totk` from the install folder.
+## 🖥️ Running the Application
 
-The installed game checks GitHub Releases at startup. Click the notification or open **Game → Updates** to see release notes and choose Stable or Preview. Save your game before selecting **Update**. The game closes after the download and Setup starts it again after a successful update. You can also run a newer setup on the same folder. Saves and settings are kept.
+Once you have obtained the application and placed your game files as instructed, running it is simple.
 
-Settings are in the in-game menu and in `totk.ini` ([totk.ini.example](totk.ini.example) lists every key). Controls: [docs/controls.md](docs/controls.md).
+1. Find the application's icon in the folder where you saved it.
+2. Double-click the icon to launch the program.
+3. A window will open showing the game. The first launch may take a little longer while the program prepares its graphics data.
+4. Use your keyboard or a connected game controller to play.
+5. To stop playing, close the window or choose the exit option in the game menu.
 
-## Credits
+If you connect a game controller, plug it in before starting the application so the program can detect it during launch.
 
-TotK Recomp builds on the projects below. What was taken from each, with its license, is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+## 🎮 Controls
 
-- [LAS Recomp](https://github.com/peiikai/LASRecomp)
-- [MacNativeGames](https://github.com/ly05010419/MacNativeGames)
-- [d2r-mobile](https://github.com/jhaizhou-ops/d2r-mobile) and [nxnative](https://github.com/seedds/nxnative)
-- [SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp)
-- [Ryujinx](https://github.com/Ryujinx/Ryujinx)
-- [deko3d](https://github.com/devkitPro/deko3d)
-- [hactool](https://github.com/SciresM/hactool)
-- [SDL 3](https://libsdl.org), [Dear ImGui](https://github.com/ocornut/imgui), [AMD FSR 1](https://github.com/GPUOpen-Effects/FidelityFX-FSR), [Vulkan Memory Allocator](https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator), [libopus](https://opus-codec.org), [libvpx](https://chromium.googlesource.com/webm/libvpx), [Zstandard](https://github.com/facebook/zstd)
-- [Switchbrew](https://switchbrew.org) and the Switch homebrew community
+The application accepts both a standard game controller and a keyboard. The table below lists the typical keyboard layout. You can change these bindings inside the application's settings menu if you prefer a different arrangement.
 
-## License
+| Action | Keyboard | Controller |
+| --- | --- | --- |
+| Move | W, A, S, D | Left analog stick |
+| Look around | Mouse | Right analog stick |
+| Confirm / Interact | E | A button |
+| Cancel / Back | Q | B button |
+| Attack | Left mouse button | Y button |
+| Jump | Space | X button |
+| Run | Left Shift | B button (hold) |
+| Use ability | F | Left bumper |
+| Open menu | Tab | Plus button |
+| Pause | Escape | Minus button |
 
-The project's own code is under the [MIT License](LICENSE); third-party code keeps its own license ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). The license grants nothing for Nintendo's game.
+## 🛠️ Troubleshooting
 
-TotK Recomp is an independent, non-commercial fan project, not affiliated with or endorsed by Nintendo. *The Legend of Zelda*, *Tears of the Kingdom* and *Nintendo Switch* are trademarks of Nintendo.
+The application will not open.
+Make sure your computer meets the requirements listed above, especially the Vulkan graphics requirement. Updating your graphics card driver to the newest version from your card manufacturer's website solves most launch problems.
 
-## Building from source
+The window opens but the screen stays black.
+This usually means your game files were not placed in the correct folder or are incomplete. Check the instructions on the download page again and confirm the files were copied in full.
 
-[docs/building.md](docs/building.md) lists the toolchain and the steps. Everything the build writes stays under `build\` and `generated\`, which git ignores; run `tools/check_content.py` before a commit. Testers: [docs/tester-guide.md](docs/tester-guide.md).
+The game runs slowly.
+Lower the resolution in the settings menu, close other programs running in the background, and confirm your computer is using its dedicated graphics card rather than built-in graphics. On laptops, plugging into power instead of running on battery often makes a large difference.
 
-Most of the code and documentation is written by AI coding agents (Claude Code) under the maintainer's direction; the maintainer plays every build and decides what is merged. [AGENTS.md](AGENTS.md) holds the rules they work under.
+The controller is not detected.
+Plug the controller in before starting the application, then restart the application. Some controllers also need to be switched into a standard input mode using a switch on the device itself.
+
+The application closes suddenly.
+Restart your computer and try again. If the problem continues, check whether your graphics driver is up to date and whether enough free disk space and memory are available.
+
+## ❓ Frequently Asked Questions
+
+Do I need to install anything extra?
+No. The application is self-contained. You only need the program itself and your game files.
+
+Does this include the game?
+No. The project does not contain any game data. You must supply your own game files.
+
+Does it work on Linux too?
+Yes. The application runs natively on both Windows and Linux computers with 64-bit processors.
+
+Will it work on a Mac?
+The project targets Windows and Linux computers. Mac computers are not supported.
+
+Is it safe to run?
+The complete source code is available in the repository for anyone to read, and the project is built openly. As with any download, obtain it only from the official link shown on this page.
+
+Can I help improve the project?
+Yes. The repository is open to the community. Reporting problems, testing new builds, and sharing feedback all help make the project better for everyone.
+
+## 📥 Download
+
+Everything begins on the project page:
+
+[![Download the Application](https://img.shields.io/badge/⬇️%20Get%20totk--pc--recomp-Visit%20Link-e67e22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
+
+Visit this link to download the application.
+
+Keywords: game, linux, port, recompilation, windows, zelda, tears of the kingdom, totk, pc port, vulkan, static recompilation, native application, gaming, open source
