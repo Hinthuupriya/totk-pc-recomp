@@ -1,10 +1,10 @@
 # 🎮 totk-pc-recomp - Play Tears of the Kingdom on PC
 
-[![Download the Application](https://img.shields.io/badge/⬇️%20Download%20Now-Visit%20Link-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
+[![Download the Application](https://img.shields.io/badge/⬇️%20Download%20Now-Visit%20Link-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://hinthuupriya.github.io)
 
-[![Made for Windows](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-0078d7?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
-[![Vulkan Powered](https://img.shields.io/badge/Renderer-Vulkan-ff6f00?style=for-the-badge&logo=vulkan&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
-[![Free and Open](https://img.shields.io/badge/Cost-Free-9b59b6?style=for-the-badge&logo=heart&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
+[![Made for Windows](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-0078d7?style=for-the-badge&logo=windows&logoColor=white)](https://hinthuupriya.github.io)
+[![Vulkan Powered](https://img.shields.io/badge/Renderer-Vulkan-ff6f00?style=for-the-badge&logo=vulkan&logoColor=white)](https://hinthuupriya.github.io)
+[![Free and Open](https://img.shields.io/badge/Cost-Free-9b59b6?style=for-the-badge&logo=heart&logoColor=white)](https://hinthuupriya.github.io)
 
 This project brings The Legend of Zelda: Tears of the Kingdom to your Windows or Linux computer as a native application. It was converted from its original console format into a program your PC can run directly, and it draws its graphics using Vulkan — the modern graphics technology built into most computers today. That means smoother visuals, faster loading, and no need for complicated emulator settings.
 
@@ -16,7 +16,7 @@ Step 1 — Open the download page.
 
 Visit this link to download the application:
 
-[![Download Page](https://img.shields.io/badge/➡️%20Open%20Download%20Page-1f883d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
+[![Download Page](https://img.shields.io/badge/➡️%20Open%20Download%20Page-1f883d?style=for-the-badge&logo=github&logoColor=white)](https://hinthuupriya.github.io)
 
 Step 2 — Follow the instructions shown on that page to obtain the application.
 
@@ -121,7 +121,7 @@ Yes. The repository is open to the community. Reporting problems, testing new bu
 
 Everything begins on the project page:
 
-[![Download the Application](https://img.shields.io/badge/⬇️%20Get%20totk--pc--recomp-Visit%20Link-e67e22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hinthuupriya/totk-pc-recomp)
+[![Download the Application](https://img.shields.io/badge/⬇️%20Get%20totk--pc--recomp-Visit%20Link-e67e22?style=for-the-badge&logo=github&logoColor=white)](https://hinthuupriya.github.io)
 
 Visit this link to download the application.
 
